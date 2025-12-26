@@ -1,0 +1,6 @@
+# Conda environments (large, should not be uploaded)
+Work_Space_ML/
+Work_Space_Nordic/
+
+# macOS
+.DS_Store

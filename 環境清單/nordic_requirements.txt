@@ -1,0 +1,22 @@
+# Nordic Environment - BLE & Embedded Development
+# Pip packages
+nrfutil
+pc-ble-driver-py
+bleak
+pyspinel
+piccata
+intelhex
+crcmod
+future
+ecdsa
+enum34
+ipaddress
+libusb1
+protobuf==3.20.3
+behave
+parse
+parse-type
+cucumber-expressions
+cucumber-tag-expressions
+pyobjc-framework-corebluetooth
+pyobjc-framework-libdispatch

@@ -1,0 +1,26 @@
+# ML Environment - Machine Learning & Data Science
+# Core packages (via conda)
+# numpy pandas scipy scikit-learn matplotlib jupyter spyder
+
+# Pip packages
+wandb
+gymnasium
+mujoco
+glfw
+pyopengl
+trimesh
+tqdm
+gitpython
+gitdb
+smmap
+sentry-sdk
+pydantic
+pydantic-core
+typing-inspection
+annotated-types
+absl-py
+etils
+fsspec
+farama-notifications
+gym
+gym-notices
